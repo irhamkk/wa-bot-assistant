@@ -32,8 +32,8 @@ Any other message in DM (or mentioning the bot in group) triggers the AI.
 
 ```bash
 # Clone
-git clone https://github.com/irhamkk/ciel-wa-bot
-cd ciel-wa-bot
+git clone https://github.com/irhamkk/wa-bot-assistant
+cd wa-bot-assistant
 
 # Install deps
 npm install
