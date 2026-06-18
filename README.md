@@ -62,8 +62,8 @@ All config via `.env`:
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `OWNER_NUMBERS` | `6287822321441` | Comma-separated owner WA numbers |
-| `OWNER_LID` | `18327128801414@lid` | Lid ID for group mention detection |
+| `OWNER_NUMBERS` | `your_wa_number` | Comma-separated owner WA numbers |
+| `OWNER_LID` | `your_lid@lid` | Lid ID for group mention detection |
 | `BOT_NAME` | `Ciel` | Bot display name |
 | `AI_BASE_URL` | `http://localhost:20128/v1` | OpenAI-compatible endpoint |
 | `AI_MODEL` | `bigpickle` | Model name at the endpoint |

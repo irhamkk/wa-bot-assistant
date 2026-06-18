@@ -6,10 +6,10 @@ require('dotenv').config();
 
 // ─── Config from .env ───
 const CONFIG = {
-  OWNER_NUMBERS: (process.env.OWNER_NUMBERS || '6287822321441')
+  OWNER_NUMBERS: (process.env.OWNER_NUMBERS || 'your_wa_number')
     .split(',')
     .map((n) => n.trim() + '@c.us'),
-  OWNER_LID: process.env.OWNER_LID || '18327128801414@lid',
+  OWNER_LID: process.env.OWNER_LID || 'your_lid@lid',
   BOT_NAME: process.env.BOT_NAME || 'Ciel',
   AI_BASE_URL: process.env.AI_BASE_URL || 'http://localhost:20128/v1',
   AI_MODEL: process.env.AI_MODEL || 'bigpickle',
